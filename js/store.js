@@ -212,7 +212,7 @@
   function emptyState() {
     const db = { meta: { version: 1, createdAt: new Date().toISOString() }, settings: {
       mode: 'personal', companyName: '艾克思盾（南宁）信息科技有限公司', ownerName: '', demo: false,
-      storagePath: 'G:\\byccf\\公司\\艾克思盾\\工作台',
+      storagePath: '（本地资料目录，部署到公开仓库时已隐藏具体路径）',
       website: 'www.aixdun.cn', email: 'service@aixdun.cn',
       businessScope: '以AI重塑未来、用技术连接世界；覆盖大健康、智慧生活、智慧办公等多领域，提供AI Agent、工作流、知识库、BOT、Skills、API封装、小程序、小红书小工具、APP开发、官网与后台系统等数字化升级服务',
       roles: ['管理员', '成员'], members: []
@@ -569,15 +569,15 @@
     load();
     const ASSET_VERSION = 2; // 提升版本号可向已初始化环境补入真实项目
     if ((db._assetsVersion || 0) >= ASSET_VERSION) return;
-    const base = 'G:\\byccf\\公司\\艾克思盾\\';
+    const base = ' LOCAL_ASSETS/';
     const assets = [
-      { title: '官网 www.aixdun.cn · 源码与后台', category: '产品介绍', tags: '官网,后台,已上线', link: base + '艾克思盾（南宁）信息科技有限公司\\app-艾克思盾官网.zip', content: '公司官网及后台管理系统。需求/PRD文档位于「项目计划书」目录：艾克思盾官网设计PRD需求文档_V1.0、官网后台管理系统需求文档_V1.0。' },
-      { title: '电子名片 App · 源码', category: '产品介绍', tags: 'APP,电子名片,源码', link: base + '艾克思盾（南宁）信息科技有限公司\\app-电子名片源码.zip', content: '电子名片 App 源码，含移动端数据截图（电子名片11.4/11.5数据.png）。' },
-      { title: '全屋智慧生活管家系统 · 商业计划书', category: '业务方案', tags: '智慧生活,BP,融资', link: base + '项目计划书\\全屋智慧生活管家系统_商业计划书_投资人版_V1.0.docx', content: '全国化战略拆解、主体架构、商业价值评估与启动资金方案、天使轮投资人版BP。' },
-      { title: '智慧生活管家与智慧办公秘书 · 商业计划书', category: '业务方案', tags: '智慧办公,BP,路演,财务测算', link: base + '项目计划书\\智慧生活管家与智慧办公秘书系统_商业计划书_策划期投资人版_V2.0.docx', content: '含路演演示PPT、财务测算表（策划期/天使轮V2.0）。' },
-      { title: '健康大数据管理与服务专业建设资料', category: '学习资料', tags: '大健康,健康大数据,专业论证', link: base + '健康大数据专业论证\\健康大数据管理与服务专业人才需求调研分析报告.docx', content: '人才需求调研分析报告、专业人才培养方案（2027级）、专家论证会材料。对应公司AI+大健康方向。' },
-      { title: '【黄马商业】工作台实操手册(事业经营)', category: '经营复盘', tags: '手册,事业经营,工作台', link: base + '【黄马商业】工作台实操手册(事业经营).pdf', content: '工作台/事业经营实操手册，可作为本工作台使用参考。' },
-      { title: '艾克思盾股权架构诊断与对外投资平台调整方案', category: '工作文档', tags: '股权,架构,投资', link: base + '项目计划书\\艾克思盾股权架构诊断与对外投资平台调整方案_20260929.docx', content: '公司股权架构诊断与对外投资平台调整方案。' },
+      { title: '官网 www.aixdun.cn · 源码与后台', category: '产品介绍', tags: '官网,后台,已上线', link: '', content: '公司官网及后台管理系统（本地存有源码与 PRD 文档，公开仓库不列出具体路径）。' },
+      { title: '电子名片 App · 源码', category: '产品介绍', tags: 'APP,电子名片,源码', link: '', content: '电子名片 App 源码（本地留存，公开仓库不列出具体路径）。' },
+      { title: '全屋智慧生活管家系统 · 商业计划书', category: '业务方案', tags: '智慧生活,BP,融资', link: '', content: '全国化战略拆解、主体架构、商业价值评估与启动资金方案（本地留存，公开仓库不列出具体路径）。' },
+      { title: '智慧生活管家与智慧办公秘书 · 商业计划书', category: '业务方案', tags: '智慧办公,BP,路演,财务测算', link: '', content: '含路演演示PPT、财务测算表（本地留存，公开仓库不列出具体路径）。' },
+      { title: '健康大数据管理与服务专业建设资料', category: '学习资料', tags: '大健康,健康大数据,专业论证', link: '', content: '人才需求调研分析报告、专业人才培养方案、专家论证会材料。对应公司AI+大健康方向（本地留存）。' },
+      { title: '工作台实操手册(事业经营)', category: '经营复盘', tags: '手册,事业经营,工作台', link: '', content: '工作台/事业经营实操手册，可作为本工作台使用参考。' },
+      { title: '公司股权与投资架构资料', category: '工作文档', tags: '股权,架构,投资', link: '', content: '股权架构诊断与对外投资平台调整相关方案（本地留存，公开仓库不列出具体文件名）。' },
       { title: 'AI与大健康交叉领域进展（公众号「艾克思盾」）', category: '学习资料', tags: '公众号,AI,大健康,智能体', link: 'https://www.aixdun.cn', content: '公众号「艾克思盾」记录公司在AI与大健康交叉领域（智能体、健康数据）的最新进展；以AI重塑未来，用技术连接世界。' },
       { title: '旗下项目域名一览（mp / modo / tk / cmo / djk）', category: '产品介绍', tags: '项目,域名,在研', link: 'https://www.aixdun.cn', content: '艾克思盾旗下项目：mp.aixdun.cn、modo.aixdun.cn、tk.aixdun.cn、cmo.aixdun.cn、djk.aixdun.cn。各项目具体业务与进度待补充。' },
       { title: 'AI 萌宠伴侣 · 项目', category: '产品介绍', tags: 'AI,萌宠,在研项目', link: '', content: 'AI萌宠伴侣项目，处于开发/进行中。产品细节、目标用户、阶段计划待补充。' }
